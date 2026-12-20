@@ -84,9 +84,11 @@ padding:12px 14px;border-radius:8px;box-shadow:0 2px 10px #777;font:13px Microso
                     center: [29.733094536033278, 106.48319964356779],
                     crs: L.CRS.EPSG3857,
                     ...{
-  "zoom": 14,
+  "zoom": 15,
   "zoomControl": true,
   "preferCanvas": true,
+  "maxBounds": [[29.68, 106.42], [29.78, 106.53]],
+  "maxBoundsViscosity": 1.0,
 }
 
                 }
@@ -100,7 +102,7 @@ padding:12px 14px;border-radius:8px;box-shadow:0 2px 10px #777;font:13px Microso
             var tile_layer_d275dfb8a6b36a33e4e229ee984ea254 = L.tileLayer(
                 "offline_tiles/{z}/{x}/{y}.png",
                 {
-  "minZoom": 12,
+  "minZoom": 15,
   "maxZoom": 16,
   "maxNativeZoom": 16,
   "noWrap": false,
@@ -11764,9 +11766,8 @@ padding:12px 14px;border-radius:8px;box-shadow:0 2px 10px #777;font:13px Microso
             map_fb508ffb4c912cd18c1a17ff0b9fcccb.addControl(mouse_position_2c4f01ab21c0d8cf5562e1e3154a9d21);
         
     
-            map_fb508ffb4c912cd18c1a17ff0b9fcccb.fitBounds(
-                [[29.70532928586655, 106.4566590678947], [29.7701042, 106.5098154205186]],
-                {}
+            map_fb508ffb4c912cd18c1a17ff0b9fcccb.setView(
+                [29.733094536033278, 106.48319964356779], 15
             );
 
         // English user-interface labels. Original Chinese station names are retained as source identifiers.
